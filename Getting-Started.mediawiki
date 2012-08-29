@@ -8,30 +8,26 @@ Now, get Django set up. There are three ways to do this:
 : <code>sudo apt-get install python-django python-scipy python-numpy python-matplotlib</code>
 
 ; 2) Use pip
-:<code>sudo apt-get install python-pip python-dev libblas-dev liblapack-dev
-:sudo pip install django scipy numpy matplotlib</code>
+:<code>sudo apt-get install python-pip python-dev libblas-dev liblapack-dev</code>
+:<code>sudo pip install django scipy numpy matplotlib</code>
 
 ;3) Use pip to install packages in a virtual environment (good for servers running multiple apps)
-:<code>sudo apt-get install python-pip python-dev libblas-dev liblapack-dev
-:sudo pip install virtualenv
-:mkdir ~/envs
-:virtualenv ~/envs/tgenv --no-site-packages
-:cd ~/envs/tgenv
-:source ./bin/activate
-:pip install django
-:pip install numpy
-:pip install scipy
-:pip install matplotlib
-:pip install nltk</code>
+:<code>sudo apt-get install python-pip python-dev libblas-dev liblapack-dev</code>
+:<code>sudo pip install virtualenv</code>
+:<code>mkdir ~/envs</code>
+:<code>virtualenv ~/envs/tgenv --no-site-packages</code>
+:<code>cd ~/envs/tgenv</code>
+:<code>source ./bin/activate</code>
+:<code>pip install django numpy scipy matplotlib nltk</code>
 Note that any time you want to execute code in the virtualenv, you need to run <code>source ./bin/activate</code> first.
 
 The third method seems to work more reliably across platforms.
 
 ; Grab the Topical Guide code and switch to the <code>dev</code> branch
-: <code>git clone git://nlp.cs.byu.edu/topicalguide
-: cd topicalguide
-: git fetch origin dev:dev
-: git checkout dev</code>
+: <code>git clone git://nlp.cs.byu.edu/topicalguide</code>
+: <code>cd topicalguide</code>
+: <code>git fetch origin dev:dev</code>
+: <code>git checkout dev</code>
 
 ; To use MySQL instead of default SQLite3 (recommended if you're deploying to the Web)
 : In <code>topic_modeling/settings.py</code> change <code>DBTYPE='sqlite3'</code> to <code>DBTYPE='mysql'</code>.
