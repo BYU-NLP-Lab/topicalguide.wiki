@@ -1,23 +1,17 @@
-__NOTOC__
-<div style="float:right; border: 1px solid black; padding: 5px; display:table; clear:right; width: 241px; background-color: #F9F9F9; margin: 5px;">
-== Demo ==
-Explore the [http://tg.byu.edu/datasets/debates2012/analyses/lda10topics 2011-2012 Republican Presidential Candidate Debates] using the Topical Guide.
-</div>
-
-<div style="float:right; border: 1px solid black; padding: 5px; display:table; clear:right; width: 241px; background-color: #F9F9F9; margin: 5px;">
-== Download ==
-The code is in a git repository hosted on Github.  It can be obtained using the following command:
-
-<code>git clone https://github.com/BYU-NLP-Lab/topicalguide.git</code>
-
-Please see [[Getting Started with the Topical Guide|Getting Started]] for information on how to use the code.
-</div>
-
-= Topical Guide =
 
 The Topical Guide is a web application that facilitates the discovery of topical patterns and trends in large document collections. The Topical Guide relies on probabilistic topic models, such as LDA, to reveal the semantic content in such large corpora. Many individualized visualizations of topic models have been reported in the literature, showing the potential of topic models to give valuable insight into a corpus. However, good, general, interactive tools for browsing the entire output of a topic model along with the analyzed corpus have been lacking. The Topical Guide is an interactive tool that incorporates both prior work in displaying topic models as well as some novel ideas that greatly enhance the visualization of data analyzed by these models for the sake of discovery of trends.
 '''TODO: add screenshot'''
 The Topical Guide is a [http://www.djangoproject.com/ Django] app. After inferring a topic model from a set of documents and importing the data into the browser, the tool is used by running a locally hosted web server and analyzing the data through a web browser.
+
+== Demo ==
+Explore the [http://tg.byu.edu/datasets/debates2012/analyses/lda10topics 2011-2012 Republican Presidential Candidate Debates] using the Topical Guide.
+
+== Download ==
+The code is in a git repository hosted on Github.  Using the following command to clone the repository:
+
+<code>git clone https://github.com/BYU-NLP-Lab/topicalguide.git</code>
+
+Please see [[https://github.com/BYU-NLP-Lab/topicalguide/master/README.rst|Getting Started]] for installation instructions.
 
 == Papers ==
 
