@@ -2,16 +2,20 @@ The Topical Guide is a web application that facilitates the discovery of topical
 '''TODO: add screenshot'''
 The Topical Guide is a [http://www.djangoproject.com/ Django] app. After inferring a topic model from a set of documents and importing the data into the browser, the tool is used by running a locally hosted web server and analyzing the data through a web browser.
 
-== Demo ==
+== Topical Guide ==
+
+=== Demo ===
 Explore the [http://tg.byu.edu/datasets/debates2012/analyses/lda10topics 2011-2012 Republican Presidential Candidate Debates] using the Topical Guide.
 
-== Download ==
+=== Download ===
 The code is in a git repository hosted on Github.  Using the following command to clone the repository:
 
 :<code>git clone https://github.com/BYU-NLP-Lab/topicalguide.git</code>
 
+=== Setup ===
 Please see the [https://github.com/BYU-NLP-Lab/topicalguide/blob/master/README.rst README] for installation and setup instructions.
 
+=== [[Documentation]] ===
 For information about many aspects of the Topical Guide, including how to import data into it, how to run the server locally, how to use the browser once it is running, and how to add new features, visit our [[Documentation|documentation]] page.
 
 == Papers ==
