@@ -2,7 +2,7 @@ The Topical Guide is a web application that facilitates the discovery of topical
 '''TODO: add screenshot'''
 The Topical Guide is a [http://www.djangoproject.com/ Django] app. After inferring a topic model from a set of documents and importing the data into the browser, the tool is used by running a locally hosted web server and analyzing the data through a web browser.
 
-== Topical Guide ==
+== Getting Started ==
 
 === Demo ===
 Explore the [http://tg.byu.edu/datasets/debates2012/analyses/lda10topics 2011-2012 Republican Presidential Candidate Debates] using the Topical Guide.
