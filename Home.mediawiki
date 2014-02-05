@@ -8,17 +8,16 @@ Explore the [http://tg.byu.edu/datasets/debates2012/analyses/lda10topics 2011-20
 == Download ==
 The code is in a git repository hosted on Github.  Using the following command to clone the repository:
 
-<code>git clone https://github.com/BYU-NLP-Lab/topicalguide.git</code>
+:<code>git clone https://github.com/BYU-NLP-Lab/topicalguide.git</code>
 
-Please see [https://github.com/BYU-NLP-Lab/topicalguide/blob/master/README.rst Getting Started] for installation instructions.
+Please see the [https://github.com/BYU-NLP-Lab/topicalguide/blob/master/README.rst README] for installation and setup instructions.
+
+For information about many aspects of the Topical Guide, including how to import data into it, how to run the server locally, how to use the browser once it is running, and how to add new features, visit our [[Documentation|documentation]] page.
 
 == Papers ==
 
 Our "system" paper explaining the abilities of our Topical Guide:
 :Matthew J. Gardner, Joshua Lutes, Jeff Lund, Josh Hansen, Dan Walker, Eric Ringger, Kevin Seppi.  [http://cseweb.ucsd.edu/~lvdmaaten/workshops/nips2010/papers/gardner.pdf "The Topic Browser: An Interactive Tool for Browsing Topic Models"].  ''Proceedings of the [http://cseweb.ucsd.edu/~lvdmaaten/workshops/nips2010/ Workshop on Challenges of Data Visualization]'', held in conjunction with the 24th Annual Conference on Neural Information Processing Systems (NIPS 2010).  December 11, 2010. Whistler, BC, Canada.
-
-== [[Topical Guide Documentation|Documentation]] ==
-For information about many aspects of the Topical Guide, including how to import data into it, how to run the server locally, how to use the browser once it is running, and how to add new features, visit our [[Topical Guide Documentation|documentation]] page.
 
 == License ==
 The code for the Topical Guide is released under the terms of the [http://www.gnu.org/licenses/agpl.html AGPLv3] or (at your choice) any later version of that license.  If for any reason you wish to use the code under other terms, please contact the Copyright Licensing Office, Brigham Young University, 3760 HBLL, Provo, UT 84602, (801) 422-9339 or 422-3821, Email: <code>copyright AT byu DOT edu</code>.
