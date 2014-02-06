@@ -1,4 +1,5 @@
-== [[Documentation: Importing|Importing]] ==
+== [[Documentation: Importing|Importing]] ==]
+For details on the many ways you can import a data set click [[Documentation: Importing|here]].
 
 == [[Documentation: Using the Topical Guide|Using the Topical Guide]] ==
 For detailed information on how to navigate the website click [[Documentation: Using the Topical Guide|here]].
