@@ -1,0 +1,4 @@
+== [[Documentation: Importing|Importing]] ==
+
+== [[Documentation: Navigation|Navigation]] ==
+For detailed information on how to navigate the website click [[Documentation: Navigation|here]].
