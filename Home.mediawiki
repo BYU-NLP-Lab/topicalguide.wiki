@@ -16,7 +16,7 @@ The code is in a git repository hosted on Github.  Using the following command t
 Please see the [https://github.com/BYU-NLP-Lab/topicalguide/blob/master/README.rst README] for installation and setup instructions.
 
 === [[Documentation]] ===
-For more detailed information about the Topical Guide -- including how to import data, run the server, and navigate a data set using your browser -- visit our [[Documentation|documentation]] page.
+For more detailed information about the Topical Guide -- including how to import a data set, and navigate a data set using your browser -- visit our [[Documentation|documentation]] page.
 
 == Papers ==
 Our "system" paper explaining the abilities of our Topical Guide:
