@@ -1,0 +1,28 @@
+There are two methods that may be used to import a data set:
+# Use the built in methodology.
+# Customize your own methodology.
+
+== Built-In ==
+You can use the command-line utility provided by the project to import a data set.  Just type the following into the console at the Topical Guide root directory:
+:<code>python topicalguide.py import raw-data/state_of_the_union</code>
+The GenericDataset class will look in the directory <tt>raw-data/state_of_the_union</tt> for the file <tt>dataset_metadata.json</tt> and the directory <tt>documents</tt>.
+
+The file must have the structure as seen in the example data set "State of the Union".  The "types" refer to the type of the metadata, some examples are "name" would have the type "text" and "year" might have the type "int".
+Next the "data" contains the metadata for the entire data set such as 
+:"readable_name" : "State of the Union"
+which is the name as it will be displayed on the website.  The rest of the items under "data" are self explanatory and will also show up on the website.
+Finally, the "document_types" contain the types of metadata for every document in the <code>documents</code> directory.
+
+The <code>documents</code> directory contain the documents the comprise the data set.  Each file represents a document and must be in the following format:
+:metadata key: metadata value
+:another metadata key: another value
+:
+:The document text...
+Note that there must be two new-lines between the metadata and the document text.
+
+As long as your data set follows this format the import tool knows how to read it.  We've included the "State of the Union" data set as an example.
+
+== Configuration ==
+***UNDER CONSTRUCTION***
+
+To import by configuration create your own class that extends from GenericDataset, and if needed, even create classes that inherit from GenericDocumentIterator and GenericDocument.  These classes can be found in <code>$TOPICAL_GUIDE_ROOT/import_tool/dataset_classes/generic_dataset.py</code>.  Read and follow the documentation for the methods overwriting any as needed.
