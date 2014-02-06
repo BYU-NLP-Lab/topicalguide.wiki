@@ -1,6 +1,6 @@
 There are two methods that may be used to import a data set:
-# Use the built in methodology.
-# Customize your own methodology.
+# Use the built-in command-line utility and the GenericDataset class,
+# or Customize your own class.
 
 == Built-In ==
 You can use the command-line utility provided by the project to import a data set.  Just type the following into the console at the Topical Guide root directory:
