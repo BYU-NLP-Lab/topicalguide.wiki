@@ -38,6 +38,4 @@ Contributions to the code are welcome.  Currently the best way to contribute is 
 
 '''Original Author:''' Joshua Lutes
 
-'''Third-party software:''' See [[Topical Guide Dependencies|the list of third-party software used by the Topical Guide]].
-
-[[Category:Topical Guide]]
+'''Third-party software:''' See the list of [[Dependencies|third-party software]] used by the Topical Guide.
