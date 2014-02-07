@@ -1,5 +1,6 @@
 The Topical Guide is a web application that facilitates the discovery of topical patterns and trends in large document collections. The Topical Guide relies on probabilistic topic models, such as LDA, to reveal the semantic content in such large corpora. Many individualized visualizations of topic models have been reported in the literature, showing the potential of topic models to give valuable insight into a corpus. However, good, general, interactive tools for browsing the entire output of a topic model along with the analyzed corpus have been lacking. The Topical Guide is an interactive tool that incorporates both prior work in displaying topic models as well as some novel ideas that greatly enhance the visualization of data analyzed by these models for the sake of discovery of trends.
-[[https://facwiki.cs.byu.edu/nlp/images/8/80/Tgscreenshot_7feb2012.png|align=center]]
+[[https://github.com/BYU-NLP-Lab/topicalguide/blob/refactoring/wiki/2012-02-07_topicalguide_screenshot.png
+|align=center]]
 The Topical Guide is a [http://www.djangoproject.com/ Django] app. After inferring a topic model from a set of documents and importing the data into the browser, the tool is used by running a locally hosted web server and analyzing the data through a web browser.
 
 == Getting Started ==
