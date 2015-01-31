@@ -1,8 +1,0 @@
-== [[Documentation: Importing|Importing]] ==
-For details on the many ways you can import a data set click [[Documentation: Importing|here]].
-
-== [[Documentation: Metrics|Metrics]] ==
-For details on the many metrics that the Topical Guide uses click [[Documentation: Metrics|here]].
-
-== [[Documentation: Using the Topical Guide|Using the Topical Guide]] ==
-For detailed information on how to navigate the website click [[Documentation: Using the Topical Guide|here]].
