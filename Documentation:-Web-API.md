@@ -63,7 +63,8 @@ Example Output in the form of a JSON string:
     }
 
 ## Other Options
-The available keys and associated values are as follows:
+For each attribute of a dataset, analysis, topic, document, or word the name of the attribute will be a key nested under the corresponding dataset, etc.
+The available query keys and allowed values are as follows:
 
 ### datasets
 Takes a comma separated list of dataset names or '*' for all datasets.
@@ -82,4 +83,47 @@ Takes a comma separated list of words or '*' for all words.  This key can allow 
 
 ### dataset_attr
 Takes a comma separated list of attributes. The allowed attributes include metadata, metrics, document_count, and analysis_count.
+* metadata: return a dictionary of key:value pairs
+* metrics: return a dictionary of key:value pairs
+
+### analysis_attr
+Takes a comma separated list of attributes. The allowed attributes include metadata, metrics, and topic_count.
+* See dataset_attr for metadata and metrics.
+* topic_count: return an integer greater than or equal to zero
+
+### topic_attr
+Takes a comma separated list of attributes. The allowed attributes include metadata, metrics, names, pairwise, top_n_words, top_n_documents, word_tokens, word_token_documents_and_locations.
+* See dataset_attr for metadata and metrics.
+* names: return a dictionary of key:value pairs where the key is the naming scheme used and value is the name for the topic
+* pairwise: return a dictionary of key:value pairs where the key is the pairwise metric name and the value is an array of floats indicating the topic-topic metric value, the index position of the array is the number of the other topic
+* top_n_words: requires the query key `top_n_words` to also be specified; return a dictionary of maximum size n, where each word is a key and the associated count of the word in the scope of the topic is the value
+* top_n_documents: requires the query key `top_n_documents` to also be specified; return a dictionary of maximum size n, where each document is mapped to a token count of the number of tokens the corresponding topic contains in that document
+* 
+
+### document_attr
+
+
+### word_attr
+
+
+### topic_pairwise
+
+### top_n_documents
+
+### top_n_words
+
+### document_continue
+
+
+### document_limit
+
+
+### document_seed
+
+
+### word_metrics
+
+
+### token_indices
+
 
