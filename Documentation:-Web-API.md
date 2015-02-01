@@ -10,7 +10,7 @@ For private data, a POST request to the following URL is used:
 
     https://<domain>/user_api
 
-## Normalization
+## Etiquette and Normalization
 As a courtesy we ask that all GET requests to the API are normalized to take advantage of cashing.  If you're building on top of our web framework then this is done for you when the `submitQueryByHash` function is used.
 
 ## Formats
