@@ -11,7 +11,7 @@ For private data, a POST request to the following URL is used:
     https://<domain>/user_api
 
 ## Etiquette and Normalization
-As a courtesy we ask that all GET requests to the API are normalized to take advantage of cashing.  If you're building on top of our web framework then this is done for you when the `submitQueryByHash` function is used.
+As a courtesy we ask that all GET requests to the API are normalized to take advantage of cashing. Sort each query key and each list of values alphanumerically in ascending order. If you're building in our JavaScript framework for visualizations then this is done for you when the `submitQueryByHash` function is used.
 
 ## Formats
 Requests to the above URLs will yield a JSON string specifying the requested information.
@@ -62,6 +62,9 @@ Example Output in the form of a JSON string:
         }
     }
 
+## Context
+Context matters. Each analysis is in the context of the associated dataset, each topic and document are in the context of both a dataset and analysis. Specifying the document without a dataset or analysis will result in an empty result.
+
 ## Other Options
 For each attribute of a dataset, analysis, topic, document, or word the name of the attribute will be a key nested under the corresponding dataset, etc.
 The available query keys and allowed values are as follows:
@@ -98,32 +101,36 @@ Takes a comma separated list of attributes. The allowed attributes include metad
 * pairwise: return a dictionary of key:value pairs where the key is the pairwise metric name and the value is an array of floats indicating the topic-topic metric value, the index position of the array is the number of the other topic
 * top_n_words: requires the query key `top_n_words` to also be specified; return a dictionary of maximum size n, where each word is a key and the associated count of the word in the scope of the topic is the value
 * top_n_documents: requires the query key `top_n_documents` to also be specified; return a dictionary of maximum size n, where each document is mapped to a token count of the number of tokens the corresponding topic contains in that document
-* 
+* word_tokens: requires that the query key `words` is set; return a dictionary of words mapping to an array of 2-tuples; the first element in the tuple is the document, the second the index of the token in that document
+* word_tokens_documents_and_locations: requires that the query key `documents` is set; return a dictionary mapping the document names to an array of 2-tuples; the first element in the tuple is the start index as a character offset and the second is the ending index of the token
 
 ### document_attr
-
-
-### word_attr
-
+Takes a comma separated list of attributes. The allowed attributes include metadata, metrics, top_n_topics, kwic, and word_token_topics_and_locations.
+* See dataset_attr for metadata and metrics.
+* text: return the document's raw text as given to the import system
+* top_n_topics
+* kwic: stands for "key word in context"; 
+* word_token_topics_and_locations: 
 
 ### topic_pairwise
 
 ### top_n_documents
+Specify an integer greater than zero.
 
 ### top_n_words
+Specify an integer greater than zero.
 
 ### document_continue
-
+Specify an integer greater than zero. This integer will represent the document index to start at for sequential document retrieval.
 
 ### document_limit
-
+Specify an integer greater than zero. The integer cannot be greater than 1000.
 
 ### document_seed
-
+Specify any integer to seed the random sampler.
 
 ### word_metrics
 
 
 ### token_indices
-
 
