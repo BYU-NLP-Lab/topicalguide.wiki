@@ -124,10 +124,10 @@ Specify an integer greater than zero.
 Specify an integer greater than zero. This integer will represent the document index to start at for sequential document retrieval.
 
 ### document_limit
-Specify an integer greater than zero. The integer cannot be greater than 1000.
+Optionally specify an integer greater than zero but less than 1000. The default value is 1000.
 
 ### document_seed
-Specify any integer to seed the random sampler.
+Specify any integer to seed the random sampler. This will override sequential document retrieval.
 
 ### word_metrics
 
