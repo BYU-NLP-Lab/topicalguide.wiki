@@ -1,5 +1,8 @@
 __NOTOC__
-The authors of the Topical Guide wish to acknowledge the following software projects and individuals for generously providing their code under the terms of the indicated licenses:
+The authors of the Topical Guide wish to acknowledge the following software projects and individuals for 
+
+
+generously providing their code under the terms of the indicated licenses:
 ===Topic Modeling===
 *[http://mallet.cs.umass.edu/ MALLET] (CPL)
 *[http://www.cs.princeton.edu/~blei/topicmodeling.html TurboTopics] by David Blei (GPLv2+)
