@@ -1,12 +1,13 @@
 ## Contents
 
-###[[Home|Home]]
+### [[Home|Home]]
 
-###Documentation
+### User Documentation
+> ##### [[User Interface|Documentation: User Interface]]
+##### [[Metrics|Documentation: Metrics]]
+##### [[Importing a Dataset|Documentation: Importing a Dataset]]
 
-> #####[[User Interface|Documentation: User Interface]]
-#####[[Metrics|Documentation: Metrics]]
-#####[[Web API|Documentation: Web API]]
-#####[[Import System|Documentation: Import System]]
-
-###[[Dependencies]]
+### Programmer Documentation
+> ##### [[Dependencies|Documentation: Dependencies]]
+##### [[Web API|Documentation: Web API]]
+##### [[Import System|Documentation: Import System]]
