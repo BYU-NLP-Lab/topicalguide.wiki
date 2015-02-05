@@ -7,4 +7,8 @@ To implement your own dataset interface create your own python script in the `im
 
 ### Analyses
 
-Documentation coming soon.
+Creating a way to perform an analysis on an imported dataset is similar to creating an interface to a dataset. First, create your own python script in `import_tool/analysis/interfaces`. Second, create a class that inherits from `AbstractAnalysis` as found in `import_tool/analysis/interfaces/abstract_analysis.py`. Third, follow the documentation as found in the previously named file. Fourth, test your analysis by hooking it up to the command-line utility by adding the class to a list in `import_tool/analysis/interfaces/__init__.py`. Then use the `--dry-run` flag to test your analysis on an existing dataset.
+
+### Import System Utilities
+
+If you don't want to use the command-line utility, or you want to create some other way for the user to select options before importing a dataset or running an analysis, then use the methods as found in `import_tool/import_system_utilities.py`. This file contains the methods that import the data into the database from the interfaces as mentioned above. See the documentation in the file for more details.
