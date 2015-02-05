@@ -108,11 +108,12 @@ Takes a comma separated list of attributes. The allowed attributes include metad
 Takes a comma separated list of attributes. The allowed attributes include metadata, metrics, top_n_topics, kwic, and word_token_topics_and_locations.
 * See dataset_attr for metadata and metrics.
 * text: return the document's raw text as given to the import system
-* top_n_topics
-* kwic: stands for "key word in context"; 
+* top_n_topics: return a dictionary mapping topic numbers to their token counts in the current document
+* kwic: stands for "key word in context"; returns a mapping from the specified `token_indices` to a 4-tuple of the following format: (start, word, after, word_type). Where start is the text before the word, word is the word how it appears in the text, after is the text after the word, and word_type is the word token (this is different than the word since it could be in lowercase or a different form than the word in context).
 * word_token_topics_and_locations: 
 
 ### topic_pairwise
+Requires that the `pairwise` keyword is included in `topic_attr`. Takes a list of the desired metrics. Currently the available metrics include `Word Correlation` and `Document Correlation`.
 
 ### top_n_documents
 Specify an integer greater than zero.
@@ -129,8 +130,5 @@ Optionally specify an integer greater than zero but less than 1000. The default 
 ### document_seed
 Specify any integer to seed the random sampler. This will override sequential document retrieval.
 
-### word_metrics
-
-
 ### token_indices
-
+Requires `kwic` to be included in `document_attr`. Takes a list of indices of tokens desired for the specified document.
