@@ -1,1 +1,1 @@
-Documentation coming soon.
+When navigating the TopicalGuide website there is a blue question mark in the top right corner of the navigation bar that provides help for the current page. Since the GUI may be changing soon I will refer you to the actual website rather than documenting the GUI both here and there.
