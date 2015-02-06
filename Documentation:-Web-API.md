@@ -110,7 +110,7 @@ Takes a comma separated list of attributes. The allowed attributes include metad
 * text: return the document's raw text as given to the import system
 * top_n_topics: return a dictionary mapping topic numbers to their token counts in the current document
 * kwic: stands for "key word in context"; returns a mapping from the specified `token_indices` to a 4-tuple of the following format: (start, word, after, word_type). Where start is the text before the word, word is the word how it appears in the text, after is the text after the word, and word_type is the word token (this is different than the word since it could be in lowercase or a different form than the word in context).
-* word_token_topics_and_locations: 
+* word_token_topics_and_locations: requires the desired words to be specified in the `words` list; return a dictionary mapping each word to a 2-tuple where the first element is the topic number and the second element is the character offset (from the beginning of the document text) of the word in the document
 
 ### topic_pairwise
 Requires that the `pairwise` keyword is included in `topic_attr`. Takes a list of the desired metrics. Currently the available metrics include `Word Correlation` and `Document Correlation`.
