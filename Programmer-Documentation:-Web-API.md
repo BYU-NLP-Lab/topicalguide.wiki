@@ -105,7 +105,7 @@ Takes a comma separated list of attributes. The allowed attributes include metad
 * word_token_documents_and_locations: requires that the query key `documents` is set; return a dictionary mapping the document names to an array of 2-tuples; the first element in the tuple is the start index as a character offset and the second is the ending index of the token
 
 ### document_attr
-Takes a comma separated list of attributes. The allowed attributes include metadata, metrics, top_n_topics, kwic, and word_token_topics_and_locations.
+Takes a comma separated list of attributes. The allowed attributes include metadata, metrics, text, top_n_topics, kwic, and word_token_topics_and_locations.
 * See dataset_attr for metadata and metrics.
 * text: return the document's raw text as given to the import system
 * top_n_topics: return a dictionary mapping topic numbers to their token counts in the current document
