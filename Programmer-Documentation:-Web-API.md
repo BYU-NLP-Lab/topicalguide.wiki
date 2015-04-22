@@ -99,7 +99,7 @@ Takes a comma separated list of attributes. The allowed attributes include metad
 * See dataset_attr for metadata and metrics.
 * names: return a dictionary of key:value pairs where the key is the naming scheme used and value is the name for the topic
 * pairwise: return a dictionary of key:value pairs where the key is the pairwise metric name and the value is an array of floats indicating the topic-topic metric value, the index position of the array is the number of the other topic
-* top_n_words: requires the query key `top_n_words` to also be specified; return a dictionary of maximum size n, where each word is a key and the associated count of the word in the scope of the topic is the value
+* top_n_words: requires the query keys `top_n_words` and `words` to also be specified; return a dictionary of maximum size n, where each word is a key and the associated count of the word in the scope of the topic is the value
 * top_n_documents: requires the query key `top_n_documents` to also be specified; return a dictionary of maximum size n, where each document is mapped to a token count of the number of tokens the corresponding topic contains in that document
 * word_tokens: requires that the query key `words` is set; return a dictionary of words mapping to an array of 2-tuples; the first element in the tuple is the document, the second the index of the token in that document
 * word_token_documents_and_locations: requires that the query key `documents` is set; return a dictionary mapping the document names to an array of 2-tuples; the first element in the tuple is the start index as a character offset and the second is the ending index of the token
