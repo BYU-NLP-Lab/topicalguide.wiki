@@ -105,10 +105,11 @@ Takes a comma separated list of attributes. The allowed attributes include metad
 * word_token_documents_and_locations: requires that the query key `documents` is set; return a dictionary mapping the document names to an array of 2-tuples; the first element in the tuple is the start index as a character offset and the second is the ending index of the token
 
 ### document_attr
-Takes a comma separated list of attributes. The allowed attributes include metadata, metrics, text, top_n_topics, kwic, and word_token_topics_and_locations.
+Takes a comma separated list of attributes. The allowed attributes include metadata, metrics, text, top_n_topics, top_n_words, kwic, and word_token_topics_and_locations.
 * See dataset_attr for metadata and metrics.
 * text: return the document's raw text as given to the import system
 * top_n_topics: return a dictionary mapping topic numbers to their token counts in the current document
+* top_n_words: return a dictionary of words mapping each word to the token count
 * kwic: stands for "key word in context"; returns a mapping from the specified `token_indices` to a 4-tuple of the following format: (text_before, word, text_after, word_type). Where text_before is the text before the word, word is the word as it appears in the text, text_after is the text after the word, and word_type is the word token (this is different than the word since it could be in lowercase or a different form than the word in context).
 * word_token_topics_and_locations: requires the desired words to be specified in the `words` list; return a dictionary mapping each word to a 2-tuple where the first element is the topic number and the second element is the character offset (from the beginning of the document text) of the word in the document
 
@@ -129,6 +130,9 @@ Optionally specify an integer greater than zero but less than 1000. The default 
 
 ### document_seed
 Specify any integer to seed the random sampler. This will override sequential document retrieval.
+
+### document_n_words
+Specify the number of top words to retrieve. Goes with the top_n_words attribute specifier.
 
 ### token_indices
 Requires `kwic` to be included in `document_attr`. Takes a list of indices of tokens desired for the specified document.
