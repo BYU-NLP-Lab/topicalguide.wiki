@@ -28,9 +28,9 @@ Contributions to the code are welcome.  Currently the best way to contribute is 
 ### Credits
 **Project Leaders:** Eric Ringger and Kevin Seppi
 
-**Project Members:** Jeff Lund, Chris Tensmeyer, Joey Cozza, Craig Jacobson, Schuyler Goodman
+**Project Members:** Jordan Boyd-Graber, Schuyler Goodman, Craig Jacobson, Jeff Lund, Nozomu Okuda
 
-**Alumni:** Jared Forsyth, Matt Gardner, Josh Hansen, Tobias Kin Hou Lei, Joshua Lutes, Dan Walker, 
+**Alumni:** Joey Cozza, Jared Forsyth, Matt Gardner, Josh Hansen, Tobias Kin Hou Lei, Joshua Lutes, Chris Tensmeyer, Dan Walker, 
 
 **Original Author:** Joshua Lutes
 
