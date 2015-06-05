@@ -1,4 +1,4 @@
-The Topical Guide is a web application that facilitates the discovery of topical patterns and trends in large document collections. The Topical Guide relies on probabilistic topic models, such as LDA, to reveal the semantic content in such large corpora. Many individualized visualizations of topic models have been reported in the literature, showing the potential of topic models to give valuable insight into a corpus. However, good, general, interactive tools for browsing the entire output of a topic model along with the analyzed corpus have been lacking. The Topical Guide is an interactive tool that incorporates both prior work in displaying topic models as well as some novel ideas that greatly enhance the visualization of data analyzed by these models for the sake of discovery of trends.
+The Topical Guide is a web application that facilitates the discovery of topical patterns and trends in large document collections. The Topical Guide relies on probabilistic topic models, such as LDA, to reveal the semantic content in such large corpora.  It is an interactive tool that facilitates exploration through interaction with topics, documents, vocabulary, and metadata.  Beyond interactive exploration, it allows for modification of the underlying representations, so that human insight can constrain and guide the analysis.  Together, the topic models and human insight combine to reveal patterns more effectively than either could alone.
 
 ### Demo
 Explore the [State of the Union Addresses](http://tg.byu.edu/) using the Topical Guide.
@@ -15,7 +15,7 @@ See the [README](https://github.com/BYU-NLP-Lab/topicalguide/blob/master/README.
 For more detailed information about how to use the Topical Guide, for both users and developers, see the links for documentation on the sidebar.
 
 ### Papers
-Our "system" paper explaining the abilities of our Topical Guide:
+Our "system" paper explaining the abilities of an older version of the Topical Guide (formerly known as "The Topic Browser"):
 > Matthew J. Gardner, Joshua Lutes, Jeff Lund, Josh Hansen, Dan Walker, Eric Ringger, Kevin Seppi.  ["The Topic Browser: An Interactive Tool for Browsing Topic Models"](http://cseweb.ucsd.edu/~lvdmaaten/workshops/nips2010/papers/gardner.pdf).  _Proceedings of the_ [Workshop on Challenges of Data Visualization](http://cseweb.ucsd.edu/~lvdmaaten/workshops/nips2010/), held in conjunction with the 24th Annual Conference on Neural Information Processing Systems (NIPS 2010).  December 11, 2010. Whistler, BC, Canada.
 
 ### License
