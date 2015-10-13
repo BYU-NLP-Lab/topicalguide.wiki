@@ -11,7 +11,7 @@ For private data, a POST request to the following URL is used:
     https://<domain>/user_api
 
 ## Etiquette and Normalization
-As a courtesy we ask that all GET requests to the API are normalized to take advantage of cashing. Sort each query key and each list of values alphanumerically in ascending order. If you're building in our JavaScript framework for visualizations then this is done for you when the `submitQueryByHash` function is used.
+As a courtesy we ask that all GET requests to the API are normalized to take advantage of caching. Sort each query key and each list of values alphanumerically in ascending order. If you're building in our JavaScript framework for visualizations then this is done for you when the `submitQueryByHash` function is used.
 
 ## Formats
 Requests to the above URLs will yield a JSON string specifying the requested information.
